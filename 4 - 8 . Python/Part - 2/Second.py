@@ -63,9 +63,8 @@ display(sum())'''
 #Factorial Finding with function
 '''def fact(n):
     f=1
-    ne=n
-    for var in range(ne):
-        f*=var+1
+    for var in range(n):
+        f*=(var+1)
     return f
 
 num=int(input("Enter the Number whoes factorial you need :: "))
